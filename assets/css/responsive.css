@@ -162,3 +162,40 @@
     padding: 26px;
   }
 }
+
+/* Give experience cards more room on smaller screens */
+@media (max-width: 760px) {
+  .experience-section {
+    padding: 20px 0 60px;
+  }
+
+  .experience-intro {
+    margin-bottom: 30px;
+  }
+
+  .experience-item {
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .experience-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+  }
+
+  .experience-icon img {
+    width: 34px;
+    height: 34px;
+  }
+
+  .experience-card {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 430px) {
+  .experience-item {
+    grid-template-columns: 1fr;
+  }
+}
