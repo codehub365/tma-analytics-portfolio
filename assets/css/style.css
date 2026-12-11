@@ -41,8 +41,12 @@ img {
   margin-inline: auto;
 }
 
-/* Navigation */
+/* Keep navigation visible while scrolling */
 .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--color-background);
   padding-block: 58px 28px;
 }
 .navigation {
@@ -244,6 +248,8 @@ h1 {
 
 /* About me: portrait on the left, introduction on the right */
 .about-section {
+  /* Leave room for the sticky navigation when using the About link. */
+  scroll-margin-top: 160px;
   display: grid;
   grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
   align-items: center;
