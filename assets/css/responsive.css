@@ -220,3 +220,27 @@
     flex-direction: column;
   }
 }
+
+/* Stack certification cards on phones */
+@media (max-width: 760px) {
+  .certifications-section {
+    padding: 20px 0 60px;
+  }
+
+  .certifications-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .certification-card {
+    padding: 26px;
+  }
+}
+
+/* Contact and footer on smaller screens */
+@media (max-width: 760px) {
+  .contact-section { padding: 20px 0 60px; }
+  .contact-layout, .footer-columns { grid-template-columns: 1fr; gap: 32px; }
+  .footer-bottom { flex-direction: column; margin-top: 45px; }
+  .contact-dialog { padding: 32px 24px; }
+}

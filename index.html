@@ -6,8 +6,9 @@
   <meta name="description" content="Trisha Mae C. Agbayani's data analytics portfolio.">
   <title>Trisha Mae C. Agbayani | Data Analytics Portfolio</title>
   <!-- Change the version when updating CSS so browsers load the latest styles. -->
-  <link rel="stylesheet" href="assets/css/style.css?v=6">
-  <link rel="stylesheet" href="assets/css/responsive.css?v=6">
+  <link rel="stylesheet" href="assets/css/style.css?v=8">
+  <link rel="stylesheet" href="assets/css/responsive.css?v=8">
+  <script src="assets/js/contact.js?v=2" defer></script>
 </head>
 <body>
   <!-- Logo and navigation links -->
@@ -241,9 +242,112 @@
         </article>
       </div>
     </section>
+    <!-- Certifications and training -->
+    <section id="certifications" class="certifications-section" aria-labelledby="certifications-title">
+      <p class="certifications-eyebrow">Continuous learning</p>
+      <h2 id="certifications-title">Certifications &amp; Training</h2>
+      <p class="certifications-intro">Developing my technical and professional capabilities.</p>
+
+      <!-- Replace the disabled buttons with credential links when available. -->
+      <div class="certifications-grid">
+        <article class="certification-card">
+          <img class="certification-icon" src="assets/images/ribbon.png" alt="">
+          <h3>Data Analytics Bootcamp</h3>
+          <p>Brave Analytics</p>
+          <button class="credential-link" type="button" disabled>View credentials <img src="assets/images/arrow.png" alt=""></button>
+        </article>
+        <article class="certification-card">
+          <img class="certification-icon" src="assets/images/ribbon.png" alt="">
+          <h3>National Certificates</h3>
+          <p>TESDA</p>
+          <!-- Multiple TESDA credentials can be connected here later. -->
+          <button class="credential-link" type="button" disabled>View credentials <img src="assets/images/arrow.png" alt=""></button>
+        </article>
+        <article class="certification-card">
+          <img class="certification-icon" src="assets/images/ribbon.png" alt="">
+          <h3>Dashboarding &amp; Data Visualization</h3>
+          <p>Google Looker Studio Training</p>
+          <button class="credential-link" type="button" disabled>View credentials <img src="assets/images/arrow.png" alt=""></button>
+        </article>
+        <article class="certification-card">
+          <img class="certification-icon" src="assets/images/ribbon.png" alt="">
+          <h3>Microsoft Excel Training</h3>
+          <p>Professional Development</p>
+          <button class="credential-link" type="button" disabled>View credentials <img src="assets/images/arrow.png" alt=""></button>
+        </article>
+      </div>
+    </section>
+    <!-- Contact details and message form -->
+    <section id="contact" class="contact-section" aria-labelledby="contact-title">
+      <p class="contact-eyebrow">Get in touch</p>
+      <h2 id="contact-title">Let’s connect.</h2>
+      <p class="contact-intro">Open to entry-level opportunities in Data Analytics, Reporting, and Business Intelligence.</p>
+      <div class="contact-layout">
+        <div class="contact-details">
+          <a class="contact-card" href="mailto:trishamaecelestino@gmail.com"><img src="assets/images/email_blue.png" alt=""><span><strong>Email</strong><span>trishamaecelestino@gmail.com</span></span></a>
+          <a class="contact-card" href="https://github.com/codehub365" target="_blank" rel="noopener noreferrer"><img src="assets/images/gitblue.png" alt=""><span><strong>GitHub</strong><span>github.com/codehub365</span></span></a>
+          <a class="contact-card" href="https://www.linkedin.com/in/trisha-mae-agbayani-09534a296/" target="_blank" rel="noopener noreferrer"><img src="assets/images/linkedin_blue.png" alt=""><span><strong>LinkedIn</strong><span>Trisha Mae Agbayani</span></span></a>
+          <p class="contact-invitation">Interested in discussing job opportunities, collaborations, or my analytics projects? Feel free to reach out.</p>
+        </div>
+        <div>
+          <h3 class="contact-form-heading">Send me a message</h3>
+          <form id="contact-form" method="post">
+            <label for="contact-name">Name</label>
+            <input id="contact-name" name="name" type="text" placeholder="Your full name" required>
+            <label for="contact-email">Email Address</label>
+            <input id="contact-email" name="email" type="email" placeholder="your@email.com" required>
+            <label for="contact-subject">Subject</label>
+            <input id="contact-subject" name="subject" type="text" placeholder="Job opportunity, inquiry, etc." required>
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" placeholder="Write your message here..." required></textarea>
+            <!-- Hidden field for spam filtering; visitors should leave it empty. -->
+            <div class="contact-honeypot" aria-hidden="true"><label for="contact-website">Website</label><input id="contact-website" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+            <p id="contact-error" class="contact-error" role="alert" hidden></p>
+            <button class="contact-submit" type="submit"><span>Send Message</span><img src="assets/images/message.png" alt=""></button>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <!-- Message confirmation -->
+  <dialog id="contact-success" class="contact-dialog" aria-labelledby="success-title" aria-describedby="success-description">
+    <button class="dialog-close" type="button" aria-label="Close confirmation">&times;</button>
+    <div class="success-check" aria-hidden="true">✓</div>
+    <h2 id="success-title">Message Sent Successfully!</h2>
+    <p id="success-description">Thank you for reaching out. I'll get back to you as soon as possible.</p>
+    <button class="dialog-done" type="button">Close</button>
+  </dialog>
+
+  <!-- Footer and quick links -->
+  <footer class="site-footer container">
+    <div class="footer-columns">
+      <div class="footer-brand">
+        <p class="footer-logo">TMA</p>
+        <h2>DATA ANALYTICS PORTFOLIO</h2>
+        <p class="footer-tagline">Turning data into meaningful insights.</p>
+        <p>An aspiring Data Analyst passionate about analytics, business intelligence, and data-driven decision-making.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <h2>QUICK LINKS</h2>
+        <a href="#home">Home</a><a href="#about">About Me</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-contact">
+        <h2>GET IN TOUCH</h2>
+        <a href="mailto:trishamaecelestino@gmail.com"><img src="assets/images/email_blue.png" alt="">Email Address</a>
+        <a href="https://www.linkedin.com/in/trisha-mae-agbayani-09534a296/" target="_blank" rel="noopener noreferrer"><img src="assets/images/linkedin_blue.png" alt="">LinkedIn</a>
+        <a href="https://github.com/codehub365" target="_blank" rel="noopener noreferrer"><img src="assets/images/gitblue.png" alt="">GitHub</a>
+        <p><img src="assets/images/location.png" alt="">Metro Manila, Philippines</p>
+        <!-- Replace with a download link when the resume PDF is available. -->
+        <button class="footer-button" type="button" disabled><img src="assets/images/dl.png" alt="">DOWNLOAD RESUME</button>
+        <a class="footer-button" href="#home"><img src="assets/images/up.png" alt="">BACK TO TOP</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 TMA. All rights reserved.</p><p>Designed &amp; Developed by TMA.</p></div>
+  </footer>
 </body>
 </html>
+
 
 
 
