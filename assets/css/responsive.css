@@ -112,3 +112,37 @@
 }
 }
 
+
+/* About me on tablets and phones */
+@media (max-width: 1100px) {
+  .about-section {
+    gap: 36px;
+    padding: 30px 0 80px;
+  }
+
+  .about-description {
+    margin: 28px 0 36px;
+  }
+}
+
+@media (max-width: 760px) {
+  .about-section {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 20px 0 60px;
+  }
+
+  .about-image {
+    width: min(100%, 440px);
+    margin: 0 auto;
+  }
+
+  .about-eyebrow {
+    margin-bottom: 18px;
+  }
+
+  .about-info-row img {
+    width: 34px;
+    height: 34px;
+  }
+}

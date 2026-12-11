@@ -241,3 +241,73 @@ h1 {
   transition-duration: 0.01ms !important;
 } }
 
+
+/* About me: portrait on the left, introduction on the right */
+.about-section {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: clamp(40px, 5vw, 90px);
+  padding: 50px 0 120px;
+}
+
+.about-image img {
+  width: 100%;
+  height: auto;
+}
+
+.about-eyebrow {
+  margin: 0 0 30px;
+  color: var(--color-accent);
+  font-size: clamp(18px, 1.6vw, 28px);
+  text-transform: uppercase;
+}
+
+.about-content h2 {
+  margin: 0;
+  font-size: clamp(32px, 3vw, 56px);
+  line-height: 1.3;
+}
+
+.about-content h2 span {
+  color: var(--color-accent);
+}
+
+.about-description {
+  margin: 44px 0 64px;
+  color: var(--color-muted);
+  font-size: clamp(18px, 1.7vw, 30px);
+  line-height: 1.45;
+}
+
+/* Keep both icons aligned with their text */
+.about-info {
+  display: grid;
+  gap: 32px;
+}
+
+.about-info-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.about-info-row img {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.about-info-row h3 {
+  margin: 0;
+  font-size: clamp(19px, 1.7vw, 30px);
+  line-height: 1.3;
+}
+
+.about-info-row p {
+  margin: 8px 0 0;
+  color: var(--color-muted);
+  font-size: clamp(18px, 1.7vw, 30px);
+  line-height: 1.35;
+}
