@@ -146,3 +146,19 @@
     height: 34px;
   }
 }
+
+/* Stack the skill cards on smaller screens */
+@media (max-width: 760px) {
+  .skills-section {
+    padding: 20px 0 60px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .skill-card {
+    padding: 26px;
+  }
+}
