@@ -78,10 +78,11 @@ img {
   color: var(--color-muted);
   font-size: clamp(12px, .85vw, 15px);
   text-transform: uppercase;
-  transition: color .2s ease;
+  transition: color .2s ease, text-shadow .2s ease;
 }
-.navigation-links a:hover, .navigation-links a:focus-visible {
+.navigation-links a:hover, .navigation-links a:focus-visible, .navigation-links a[aria-current="location"] {
   color: var(--color-accent);
+  text-shadow: 0 0 12px color-mix(in srgb, var(--color-accent) 55%, transparent);
 }
 
 /* Hero */
