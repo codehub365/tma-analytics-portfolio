@@ -649,6 +649,12 @@ h1 {
   background: var(--color-card);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-card);
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.certification-card:hover {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 16px color-mix(in srgb, var(--color-accent) 55%, transparent);
 }
 
 .certification-icon {
