@@ -200,11 +200,23 @@ h1 {
   inset: 3% -6% 0;
   background: radial-gradient(ellipse at center, rgba(93, 118, 169, .32), transparent 70%);
 }
-.hero-image img {
+.hero-image .hero-portrait {
   width: min(100%, 525px);
   height: auto;
   object-fit: contain;
   object-position: bottom;
+}
+.hero-image .hero-sticker {
+  position: absolute;
+  width: clamp(80px, 10vw, 145px);
+  height: auto;
+  object-fit: contain;
+}
+.hero-sticker-creative { left: 0; top: 38%; }
+.hero-sticker-data { right: 0; top: 2%; }
+.hero-sticker-learning { right: -12%; bottom: 5%; }
+@media (max-width: 760px) {
+  .hero-sticker-learning { right: 0; bottom: 0; }
 }
 
 /* Professional summary */
