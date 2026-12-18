@@ -555,6 +555,26 @@ h1 {
   border-radius: inherit;
 }
 
+
+.dashboard-carousel { position: relative; }
+.dashboard-carousel .project-preview-dashboard { position: relative; }
+.dashboard-image-button { display: block; width: 100%; padding: 0; border: 0; border-radius: inherit; background: transparent; cursor: zoom-in; }
+.dashboard-arrow, .dashboard-close { display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 1px solid var(--color-accent); border-radius: 50%; background: rgba(13, 13, 15, .85); color: var(--color-accent); font-size: 28px; line-height: 1; cursor: pointer; }
+.dashboard-arrow { position: absolute; top: 50%; transform: translateY(-50%); }
+.dashboard-previous { left: 12px; }
+.dashboard-next { right: 12px; }
+.dashboard-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding-top: 12px; }
+.dashboard-caption { margin: 0; color: var(--color-muted); font-size: 14px; }
+.dashboard-count { margin-left: 8px; }
+.dashboard-dots { display: flex; align-items: center; gap: 4px; }
+.dashboard-dot { display: grid; place-items: center; width: 28px; height: 28px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.dashboard-dot::before { content: ''; width: 9px; height: 9px; border: 1px solid var(--color-accent); border-radius: 50%; }
+.dashboard-dot.is-active::before { background: var(--color-accent); }
+.dashboard-dialog { max-width: 95vw; max-height: 95vh; padding: 0; border: 1px solid var(--color-border); border-radius: 16px; background: var(--color-card); }
+.dashboard-dialog::backdrop { background: rgba(0, 0, 0, .85); }
+.dashboard-dialog img { display: block; width: auto; max-width: 100%; max-height: 90vh; height: auto; border-radius: inherit; }
+.dashboard-close { position: absolute; top: 10px; right: 10px; z-index: 1; }
+.dashboard-carousel button:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
 .project-preview p {
   margin: 0;
 }

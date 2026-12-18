@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="assets/css/responsive.css?v=9">
   <script src="assets/js/contact.js?v=2" defer></script>
   <script src="assets/js/main.js?v=1" defer></script>
+  <script src="assets/js/dashboard-carousel.js" defer></script>
 </head>
 <body id="home">
   <!-- Logo and navigation links -->
@@ -197,8 +198,28 @@
 
       <div class="projects-list">
         <article class="project-card">
-          <div class="project-preview project-preview-dashboard">
-            <img src="assets/images/Executive%20Overview.png" alt="Olist e-commerce analytics executive overview dashboard">
+          <div class="dashboard-carousel" aria-label="Olist dashboard pages" aria-roledescription="carousel">
+            <div class="project-preview project-preview-dashboard">
+              <button class="dashboard-image-button" type="button" aria-label="Enlarge Executive Overview dashboard">
+                <img src="assets/images/Executive%20Overview.png" alt="Olist Executive Overview dashboard">
+              </button>
+              <button class="dashboard-arrow dashboard-previous" type="button" aria-label="Previous dashboard page">&#8249;</button>
+              <button class="dashboard-arrow dashboard-next" type="button" aria-label="Next dashboard page">&#8250;</button>
+            </div>
+            <div class="dashboard-controls">
+              <p class="dashboard-caption" aria-live="polite"><span class="dashboard-name">Executive Overview</span> <span class="dashboard-count">1/5</span></p>
+              <div class="dashboard-dots" aria-label="Choose dashboard page">
+                <button type="button" class="dashboard-dot is-active" aria-label="Executive Overview" aria-current="true"></button>
+                <button type="button" class="dashboard-dot" aria-label="Delivery"></button>
+                <button type="button" class="dashboard-dot" aria-label="Freight"></button>
+                <button type="button" class="dashboard-dot" aria-label="Customers"></button>
+                <button type="button" class="dashboard-dot" aria-label="Sellers"></button>
+              </div>
+            </div>
+            <dialog class="dashboard-dialog" aria-label="Enlarged dashboard">
+              <button class="dashboard-close" type="button" aria-label="Close enlarged dashboard">&times;</button>
+              <img src="assets/images/Executive%20Overview.png" alt="Olist Executive Overview dashboard">
+            </dialog>
           </div>
           <div class="project-heading"><p class="project-category">E-Commerce &amp; Logistics</p><p class="project-number">Project 01</p></div>
           <h3>E-Commerce Order Fulfillment &amp; Customer Experience Optimization</h3>
