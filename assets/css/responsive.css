@@ -206,6 +206,10 @@
     padding: 20px 0 60px;
   }
 
+  .projects-list {
+    grid-template-columns: 1fr;
+  }
+
   .project-card {
     padding: 18px;
   }
