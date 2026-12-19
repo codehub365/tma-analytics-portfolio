@@ -7,11 +7,12 @@
   <title>Trisha Mae C. Agbayani | Data Analytics Portfolio</title>
   <link rel="icon" type="image/png" href="assets/images/tma.png">
   <!-- Change the version when updating CSS so browsers load the latest styles. -->
-  <link rel="stylesheet" href="assets/css/style.css?v=17">
+  <link rel="stylesheet" href="assets/css/style.css?v=18">
   <link rel="stylesheet" href="assets/css/responsive.css?v=9">
   <script src="assets/js/contact.js?v=2" defer></script>
   <script src="assets/js/main.js?v=1" defer></script>
   <script src="assets/js/dashboard-carousel.js" defer></script>
+  <script src="assets/js/certificates.js?v=2" defer></script>
 </head>
 <body id="home">
   <!-- Logo and navigation links -->
@@ -281,22 +282,36 @@
           <img class="certification-icon" src="assets/images/ribbon.png" alt="">
           <h3>National Certificates</h3>
           <p>TESDA</p>
-          <!-- Multiple TESDA credentials can be connected here later. -->
-          <button class="credential-link" type="button" disabled>View credentials <img src="assets/images/arrow.png" alt=""></button>
+          <button class="credential-link" type="button" data-certificates="national" aria-haspopup="dialog">View credentials <img src="assets/images/arrow.png" alt=""></button>
         </article>
         <article class="certification-card">
           <img class="certification-icon" src="assets/images/ribbon.png" alt="">
           <h3>Dashboarding &amp; Data Visualization</h3>
           <p>Google Looker Studio Training</p>
-          <button class="credential-link" type="button" disabled>View credentials <img src="assets/images/arrow.png" alt=""></button>
+          <button class="credential-link" type="button" data-certificates="looker" aria-haspopup="dialog">View credentials <img src="assets/images/arrow.png" alt=""></button>
         </article>
         <article class="certification-card">
           <img class="certification-icon" src="assets/images/ribbon.png" alt="">
           <h3>Microsoft Excel Training</h3>
           <p>Professional Development</p>
-          <button class="credential-link" type="button" disabled>View credentials <img src="assets/images/arrow.png" alt=""></button>
+          <button class="credential-link" type="button" data-certificates="excel" aria-haspopup="dialog">View credentials <img src="assets/images/arrow.png" alt=""></button>
         </article>
       </div>
+      <dialog class="certificate-dialog" aria-labelledby="certificate-title" aria-describedby="certificate-issuer">
+        <div class="certificate-dialog-content">
+          <button class="certificate-close" type="button" aria-label="Close certificate preview">&times;</button>
+          <header class="certificate-header" aria-live="polite">
+            <h3 id="certificate-title"></h3>
+            <p id="certificate-issuer"></p>
+          </header>
+          <img class="certificate-image" alt="">
+          <div class="certificate-navigation" hidden>
+            <button class="certificate-previous" type="button" aria-label="Previous certificate">&#8249;</button>
+            <span class="certificate-count" aria-live="polite"></span>
+            <button class="certificate-next" type="button" aria-label="Next certificate">&#8250;</button>
+          </div>
+        </div>
+      </dialog>
     </section>
     <!-- Contact details and message form -->
     <section id="contact" class="contact-section" aria-labelledby="contact-title">
