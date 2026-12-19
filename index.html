@@ -7,10 +7,10 @@
   <title>Trisha Mae C. Agbayani | Data Analytics Portfolio</title>
   <link rel="icon" type="image/png" href="assets/images/tma.png">
   <!-- Change the version when updating CSS so browsers load the latest styles. -->
-  <link rel="stylesheet" href="assets/css/style.css?v=19">
+  <link rel="stylesheet" href="assets/css/style.css?v=21">
   <link rel="stylesheet" href="assets/css/responsive.css?v=9">
   <script src="assets/js/contact.js?v=2" defer></script>
-  <script src="assets/js/main.js?v=1" defer></script>
+  <script src="assets/js/main.js?v=2" defer></script>
   <script src="assets/js/dashboard-carousel.js" defer></script>
   <script src="assets/js/certificates.js?v=2" defer></script>
 </head>
@@ -43,11 +43,11 @@
         <p class="hero-title">Aspiring Data Analyst</p>
         <p class="hero-description">An Information Technology graduate passionate about transforming data into meaningful insights and supporting better business decisions.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="assets/resume/resume.pdf" target="_blank" rel="noopener noreferrer">View Resume <img src="assets/images/arrow.png" alt="">
-          </a>
+          <button class="button button-primary" id="resume-button" type="button" aria-controls="resume-message">View Resume <img src="assets/images/arrow.png" alt=""></button>
           <a class="button button-secondary" href="#projects">
             <img src="assets/images/projects.png" alt=""> Explore Projects</a>
         </div>
+        <p id="resume-message" class="resume-message" role="status" hidden>My resume is currently being updated. Please check back soon.</p>
         <!-- Open a new Gmail message addressed to Trisha -->
         <div class="social-links" aria-label="Social media links">
           <a class="social-link" href="https://www.linkedin.com/in/trisha-mae-agbayani-09534a296/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)">

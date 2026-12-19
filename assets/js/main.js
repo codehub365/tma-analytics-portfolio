@@ -26,3 +26,7 @@ function updateNavigation() {
 window.addEventListener('scroll', updateNavigation, { passive: true });
 window.addEventListener('resize', updateNavigation);
 updateNavigation();
+
+document.querySelector('#resume-button')?.addEventListener('click', () => {
+  document.querySelector('#resume-message').hidden = false;
+});

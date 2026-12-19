@@ -152,6 +152,8 @@ h1 {
   background: var(--color-accent);
   color: var(--color-background);
 }
+button.button-primary { font-family: inherit; cursor: pointer; }
+.resume-message { margin: 12px 0 0; color: #ff7777; }
 .button-primary:hover {
   background: #b3cafa;
 }
