@@ -316,6 +316,10 @@ h1 {
   gap: 18px;
 }
 
+.about-info-row-centered {
+  align-items: center;
+}
+
 .about-info-row img {
   width: 42px;
   height: 42px;
